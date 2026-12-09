@@ -1,0 +1,19 @@
+services:
+  app:
+    image: test12
+    environment:
+      SERVER_PORT: "8082"
+    ports:
+      - "8081:8082"
+    volumes:
+      - name-vol:/app
+
+volumes:
+  name-vol:
+    external: true
+
+
+
+
+
+
