@@ -10,6 +10,7 @@ public class Hello {
     public String sayHi() {
         System.out.println("this is the code of dev2 sirisha");
         System.out.println("pratice of pull command sirisha");
+        System.out.println("very strong  sirisha kasu");
         return "hello dev2 sirisha sirisha";
 
     }
